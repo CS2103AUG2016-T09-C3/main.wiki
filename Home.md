@@ -3,3 +3,4 @@ Welcome to the main2 wiki!
 How to:
  * [rebase branch](https://github.com/CS2103AUG2016-T09-C3/main2/wiki/How-to-rebase-a-branch)
  * [transfer commit](https://github.com/CS2103AUG2016-T09-C3/main2/wiki/How-to-transfer-commits-from-1-branch-to-another)
+ * [delete a local or remote branch](https://github.com/CS2103AUG2016-T09-C3/main/wiki/delete-a-local-or-remote-branch)

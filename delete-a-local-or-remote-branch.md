@@ -4,4 +4,4 @@
 
 ###Deleting Remote Branch
 
-'git push origin :**_the_remote_branch_**'
+`git push origin :**_the_remote_branch_**`
